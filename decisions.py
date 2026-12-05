@@ -43,9 +43,11 @@ class decision_maker(Node):
         publishing_period=1/rate
 
         # TODO PART 5 choose your threshold
+        # threshold when the robot is considered to have reached the goal
         self.reachThreshold=0.10
 
         # TODO PART 5 your localization type
+        # use raw sensor data instead of EKF for localization
         self.localizer=localization(rawSensors)
 
 
@@ -57,6 +59,7 @@ class decision_maker(Node):
         
         elif motion_type==TRAJECTORY_PLANNER:
             # TODO PART 5 Put the gains that you concluded from lab 2
+            # gains for linear and angular PID controller gains from lab 2
             self.controller = trajectoryController(
                 klp=0.4, klv=0.5, kli=0.2,
                 kap=0.8, kav=0.6, kai=0.2,
