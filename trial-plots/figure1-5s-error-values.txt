@@ -1,0 +1,14 @@
+
+=== forward ===
+756 samples over 75.5 s
+  localization position error: mean 0.003 m, max 0.019 m, final 0.007 m
+  odometry     position error: mean 0.003 m, max 0.018 m, final 0.010 m
+  localization heading error : mean 0.007 rad, max 0.013 rad
+  odometry     heading error : mean 0.004 rad, max 0.010 rad
+
+=== lateral ===
+554 samples over 55.3 s
+  localization position error: mean 0.025 m, max 0.110 m, final 0.097 m
+  odometry     position error: mean 0.025 m, max 0.109 m, final 0.096 m
+  localization heading error : mean 0.012 rad, max 0.035 rad
+  odometry     heading error : mean 0.008 rad, max 0.030 rad
